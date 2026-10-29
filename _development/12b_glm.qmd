@@ -237,7 +237,7 @@ This math holds for any $k$ unit change in x. The linearity of the confidence in
 
 ### Example: The effect of gender on Depression {#sec-logreg-dep-ex}
 
-This uses a cleaned version of the depression data set from PMAS6. 
+This uses a cleaned version of the depression data set from PMA6. 
 
 * Binary outcome variable: Symptoms of Depression (`cases`)
 * Binary predictor variable: Gender (`sex`) as an indicator of being female

@@ -737,7 +737,7 @@ This assumption is often the hardest to be fully upheld. Here we see a slightly 
 Not really an assumption, but we can also assess the fit of a model by how well it does to predict the outcome. Using a Bayesian sampling method, the distribution of the predictions from the model should resemble the observed distribution. 
 
 ```{r}
-plot(check_posterior_predictions(pen.bmg.model))
+plot(check_predictions(pen.bmg.model))
 ```
 
 This looks like a good fit. 

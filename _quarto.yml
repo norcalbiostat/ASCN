@@ -20,42 +20,39 @@ book:
 
   chapters:
     - index.qmd
-    - part: "Preparing Data for Analysis"
+    - part: "Preparation for Analysis"
       chapters:
-        - dataprep.qmd
-    - part: "Data Visualization"
-      chapters:        
-        - data_viz.qmd
-    #     - select_analysis.qmd
-    # - part: "Statistical Inference"
-    #   chapters: 
-    #     - foundations.qmd
-    #     - bivariate_analysis.qmd
-    # - part: "Regression Modeling"
-    #   chapters: 
-    #     - reg_intro.qmd
-    #     - sl_reg.qmd
-    #     - moderation_stratification.qmd
-    #     - mlr.qmd
-    #     - model_building.qmd
-    #     - glm.qmd
-    #     - classification.qmd
-    # - part: "Multivariate Analysis"
-    #   chapters: 
-    #     - multivariate_intro.qmd
-    #     - PCA.qmd
-    #     - FA.qmd
-    # - part: "Multi-level Modeling"
-    #   chapters: 
-    #     - MLM_intro.qmd
-    #     - random_intercept.qmd
-    # - part: "Other Topics"
-    #   chapters:
-    #     - missing_data.qmd
-#    - part: "Appendix"
-#      chapters: 
-#        - common_error.qmd
-#        - setup_r.qmd
+        - 03_dataprep.qmd
+        - 04_data_viz.qmd
+        - 06_select_analysis.qmd
+    - part: "Regression Analysis"
+      chapters: 
+        - 06a_bivariate_analysis.qmd
+        - 06b_moderation_stratification.qmd
+        - 07a_reg_intro.qmd
+        - 07_sl_reg.qmd
+        - 08_mlr.qmd
+        - 08-09_model_building.qmd
+        - 12a_classification.qmd
+        - 12b_glm.qmd
+    - part: "Multivariate Analysis"
+      chapters: 
+        - 14-15_multivariate_intro.qmd
+        - 14_PCA.qmd
+        - 15_FA.qmd
+    - part: "Multi-level Modeling"
+      chapters: 
+        - 18a_MLM_intro.qmd
+        - 18b_random_intercept.qmd
+    - part: "Other Topics"
+      chapters:
+        - 10_missing_data.qmd
+    - part: "Appendix"
+      chapters: 
+        - A1_setup_r.qmd
+        - A2_common_error.qmd
+    #    - XX_foundations.qmd
+
 
 format:
   html:
